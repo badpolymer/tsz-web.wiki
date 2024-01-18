@@ -3,4 +3,18 @@
 - The application should first have a uni-lingual dictionary in Cantonese.
 - The application should allow the addition of other uni-lingual dictionaries.
 - The application should then have multiple bilingual dictionaries such as Cantonese <> Teochewese, Cantonese <> Hakka, Cantonese <> English, Cantonese <> Japanese, etc.
-- 
+- The page of a single character should be different from the page of phrases or words.
+  - The page of a single character:
+    - Show a character in a large font size.
+    - Show the number of strokes
+    - Show the Radical
+    - Show the pronunciations in different languages and dialects 
+    - Show the composed elements
+    - Show if it is the basic elements
+    - Show the changes in the glyph and related glyph.
+    - Show related characters (variations).
+    - Show the principle of the character synthesis
+- When selecting/highlighting a character, show the summary of the character.
+- The summary of a character should have:
+  - The selected character in a bigger font size.
+  - A link to the page of the character
